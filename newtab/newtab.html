@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="dark">
+<title>New Tab</title>
+<link rel="icon" href="icon.png">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  #rain { position: fixed; inset: 0; width: 100vw; height: 100vh; }
+  main { position: relative; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(28px, 6vh, 56px); }
+  a { display: block; border-radius: 8px; transition: opacity .2s, transform .2s; }
+  a:hover { opacity: .75; }
+  a:active { transform: scale(.97); }
+  a:focus-visible { outline: 2px solid #fff; outline-offset: 12px; }
+  a img { display: block; width: min(300px, 60vw); aspect-ratio: 547 / 233; }
+  #clock { display: block; }
+</style>
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+<main>
+  <a href="https://www.nightfallautomotive.co.uk" title="Go to nightfallautomotive.co.uk"><img src="nightfall-logo.svg" alt="Nightfall Automotive"></a>
+  <canvas id="clock" role="img"></canvas>
+</main>
+<script src="matrix.js"></script>
+<script src="clock.js"></script>
+</body>
+</html>

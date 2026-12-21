@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Nightfall Matrix New Tab",
+  "version": "1.1",
+  "description": "The Nightfall OS matrix rain on every new tab, white on black, with a matrix clock and the Nightfall logo.",
+  "icons": { "128": "icon.png" },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "nightfall-matrix-newtab@nightfallautomotive.co.uk",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
+  "chrome_url_overrides": { "newtab": "newtab.html" }
+}

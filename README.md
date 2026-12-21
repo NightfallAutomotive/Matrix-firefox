@@ -1,6 +1,6 @@
 # Nightfall Matrix for Firefox
 
-White-on-black matrix rain for Firefox, in two add-ons.
+White-on-black matrix rain for Firefox, in two add-ons, plus a matching live wallpaper for Wallpaper Engine.
 
 ![New tab page](preview.png)
 
@@ -8,6 +8,7 @@ White-on-black matrix rain for Firefox, in two add-ons.
 |---|---|
 | `theme/` | Animated theme: matrix rain behind the tabs and toolbar |
 | `newtab/` | New tab page: live matrix rain, a 24-hour matrix clock and the Nightfall Automotive logo |
+| `wallpaper-engine/` | Live desktop wallpaper for [Wallpaper Engine](https://www.wallpaperengine.io): the same rain, clock and logo |
 
 ## Try it
 
@@ -15,6 +16,10 @@ White-on-black matrix rain for Firefox, in two add-ons.
 2. Click **Load Temporary Add-on** and pick `manifest.json` in `theme/` or `newtab/`.
 
 Temporary add-ons go when Firefox restarts. The new tab add-on needs Firefox 140 or newer.
+
+## Use the wallpaper
+
+Copy `wallpaper-engine/` into Wallpaper Engine's `projects\myprojects` folder and restart it. Full steps are in [its README](wallpaper-engine/README.md).
 
 ## Change it
 

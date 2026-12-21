@@ -1,0 +1,17 @@
+{
+  "title": "Nightfall Matrix",
+  "description": "White-on-black matrix rain with a 24-hour matrix clock and the Nightfall Automotive logo.",
+  "type": "web",
+  "file": "index.html",
+  "preview": "preview.jpg",
+  "tags": ["Technology"],
+  "general": {
+    "properties": {
+      "schemecolor": { "order": 0, "text": "Rain and clock colour", "type": "color", "value": "1 1 1" },
+      "brightness": { "order": 1, "text": "Rain brightness (%)", "type": "slider", "min": 10, "max": 100, "value": 60 },
+      "speed": { "order": 2, "text": "Speed (%)", "type": "slider", "min": 10, "max": 200, "value": 100 },
+      "showlogo": { "order": 3, "text": "Show logo", "type": "bool", "value": true },
+      "showclock": { "order": 4, "text": "Show clock", "type": "bool", "value": true }
+    }
+  }
+}

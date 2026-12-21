@@ -15,7 +15,7 @@ White-on-black matrix rain for Firefox, in two add-ons, plus a matching live wal
 1. Open `about:debugging#/runtime/this-firefox`.
 2. Click **Load Temporary Add-on** and pick `manifest.json` in `theme/` or `newtab/`.
 
-Temporary add-ons go when Firefox restarts. The new tab add-on needs Firefox 140 or newer.
+Temporary add-ons go when Firefox restarts. The new tab add-on needs Firefox 142 or newer.
 
 ## Use the wallpaper
 
